@@ -1,0 +1,719 @@
+<!DOCTYPE html><html lang="pt-BR" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divina Nails &amp; Beauty — Manicure, Pedicure, Alongamento e Estética</title>
+  <meta name="description" content="Espaço de beleza especializado em manicure, pedicure, unhas decoradas, alongamento em gel e fibra de vidro, depilação e estética. Agende seu horário online.">
+  <link rel="stylesheet" href="estilos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&amp;family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+<link rel="stylesheet" href="marca.css"></head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-[1024px]">
+
+  <!-- Cabeçalho fixo -->
+  <header class="sticky top-0 z-40 bg-light-surface-container/95 border-b border-light-outline-variant/60 shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-4">
+      <a href="#inicio" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center border border-rose-gold/30">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">spa</span>
+        </span>
+        <div class="flex flex-col">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface leading-tight">Divina</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-primary tracking-wider uppercase">Nails &amp; Beauty</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-6">
+        <a href="#inicio" class="font-body text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Início</a>
+        <a href="#sobre" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Sobre nós</a>
+        <a href="#servicos" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Serviços</a>
+        <a href="#galeria" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Galeria</a>
+        <a href="#precos" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Preços</a>
+        <a href="#depoimentos" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Depoimentos</a>
+        <a href="#contato" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contato</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <a href="agendar.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-2 sm:py-2.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm hover:opacity-95 transition-transform duration-state-change active:scale-[0.98] shrink-0 whitespace-nowrap">
+          <span class="material-symbols-outlined text-[16px] sm:text-[18px]" aria-hidden="true">calendar_month</span>
+          <span data-design-text-token="label-lg">Agendar horário</span>
+        </a>
+        <button aria-expanded="false" aria-controls="mobile-menu" id="mobile-menu-btn" type="button" aria-label="Abrir menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container text-light-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-light-surface-container border-t border-light-outline-variant px-6 py-4">
+      <div class="flex flex-col gap-3">
+        <a href="#inicio" class="font-body text-body-md text-light-on-surface py-1">Início</a>
+        <a href="#sobre" class="font-body text-body-md text-light-on-surface-variant py-1">Sobre nós</a>
+        <a href="#servicos" class="font-body text-body-md text-light-on-surface-variant py-1">Serviços</a>
+        <a href="#galeria" class="font-body text-body-md text-light-on-surface-variant py-1">Galeria</a>
+        <a href="#precos" class="font-body text-body-md text-light-on-surface-variant py-1">Preços</a>
+        <a href="#depoimentos" class="font-body text-body-md text-light-on-surface-variant py-1">Depoimentos</a>
+        <a href="#contato" class="font-body text-body-md text-light-on-surface-variant py-1">Contato</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção Principal (Hero) -->
+    <section id="inicio" class="relative overflow-hidden py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-6">
+          <div class="inline-flex items-center gap-2 self-start px-3.5 py-1.5 rounded-full bg-light-surface-container border border-light-outline-variant">
+            <span class="material-symbols-outlined text-[16px] text-dourado" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Estúdio de beleza · Jardim Paulista</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+            Sua beleza merece<br><em>um cuidado especial.</em>
+          </h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            Realce sua beleza, renove sua autoestima e desfrute de momentos únicos de cuidado e bem-estar.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="agendar.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change">
+              <span data-design-text-token="label-lg">Agendar meu horário</span>
+            </a>
+
+            <a href="#servicos" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-surface-container text-light-primary border border-light-outline-variant font-body text-label-lg hover:bg-rose-gold-soft transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Conhecer nossos serviços</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-6 pt-6 border-t border-light-outline-variant/60">
+            <div>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">+1.800</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Clientes atendidas</p>
+            </div>
+            <div>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">4,9</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Avaliação média</p>
+            </div>
+            <div>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">100%</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Biossegurança</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Composição fotográfica inspirada nas referências -->
+        <div class="lg:col-span-6 relative">
+          <div class="relative rounded-xl overflow-hidden shadow-md border border-light-outline-variant bg-light-surface-container p-3">
+            <img src="assets/foto-1.jpg" alt="Atendimento de manicure" class="w-full h-96 lg:h-[480px] object-cover rounded-lg">
+          </div>
+          <div class="hidden sm:block absolute -bottom-6 -left-6 w-64 rounded-lg overflow-hidden shadow-lg border-4 border-light-surface-container bg-light-surface-container">
+            <img src="assets/foto-2.jpg" alt="Spa dos pés e pedicure com acabamento natural" class="w-full h-44 object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section id="servicos" class="py-16 lg:py-24 bg-light-surface-container-low border-y border-light-outline-variant/50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary uppercase tracking-wider">Menu de Experiências</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mt-2">
+              Nossos Serviços
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-2">
+              Protocolos exclusivos para unhas, depilação e estética realizados com produtos de alta performance e total conforto.
+            </p>
+          </div>
+
+          <!-- Abas de Categoria -->
+          <div role="tablist" aria-label="Categorias de serviços" class="inline-flex flex-wrap items-center gap-2 p-1.5 rounded-full bg-light-surface-container border border-light-outline-variant self-start">
+            <button role="tab" aria-selected="true" data-service-tab="unhas" class="service-tab px-5 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Unhas e cuidados</span>
+            </button>
+            <button role="tab" aria-selected="false" data-service-tab="depilacao" class="service-tab px-5 py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Depilação</span>
+            </button>
+            <button role="tab" aria-selected="false" data-service-tab="estetica" class="service-tab px-5 py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Estética e cuidados</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Grid de Serviços (renderizado via JS com todos os 22 serviços solicitados) -->
+        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch"></div>
+      </div>
+    </section>
+
+    <!-- Sobre Nós -->
+    <section id="sobre" class="py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
+          <div class="lg:col-span-6">
+            <div class="rounded-xl overflow-hidden border border-light-outline-variant shadow-sm bg-light-surface-container p-3">
+              <img src="assets/foto-3.jpg" alt="Ambiente de salão de beleza" class="w-full h-80 lg:h-[400px] object-cover rounded-lg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-5">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary uppercase tracking-wider">Nossa Essência</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              Um refúgio de beleza, acolhimento e confiança
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              A <strong>Divina Nails &amp; Beauty</strong> nasceu do propósito de transformar o cuidado pessoal em uma pausa prazerosa no seu dia. Nossa missão é unir técnica apurada, biossegurança rigorosa e atendimento humanizado para que cada cliente se sinta única.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Nossos valores são guiados pela transparência, pontualidade, respeito ao tempo de cada mulher e atualização constante das melhores tendências em nail design e estética.
+            </p>
+
+            <!-- Equipe -->
+            <div class="pt-4">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface mb-4">Especialistas que cuidam de você</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="flex items-center gap-3 p-3 rounded-md bg-light-surface-container border border-light-outline-variant">
+                  <span aria-hidden="true" class="initials">CF</span>
+                  <div>
+                    <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Camila Ferreira</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Nail Designer</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-md bg-light-surface-container border border-light-outline-variant">
+                  <span aria-hidden="true" class="initials">JC</span>
+                  <div>
+                    <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Juliana Costa</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Esteticista</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3 p-3 rounded-md bg-light-surface-container border border-light-outline-variant">
+                  <span aria-hidden="true" class="initials">BA</span>
+                  <div>
+                    <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Beatriz Almeida</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Manicure &amp; Spa</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 Diferenciais -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="bg-light-surface-container rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Atendimento personalizado</h3>
+              <span class="material-symbols-outlined text-rose-gold" aria-hidden="true">favorite</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Escuta atenta para entender o seu estilo, formato ideal e preferências em cada visita.</p>
+          </article>
+          <article class="bg-light-surface-container rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Profissionais qualificados</h3>
+              <span class="material-symbols-outlined text-rose-gold" aria-hidden="true">workspace_premium</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Equipe certificada em alongamento em fibra de vidro, nail art, estética facial e depilação.</p>
+          </article>
+          <article class="bg-light-surface-container rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Higiene e biossegurança</h3>
+              <span class="material-symbols-outlined text-rose-gold" aria-hidden="true">verified_user</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Esterilização em autoclave hospitalar e materiais descartáveis abertos na frente da cliente.</p>
+          </article>
+          <article class="bg-light-surface-container rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Produtos de qualidade</h3>
+              <span class="material-symbols-outlined text-rose-gold" aria-hidden="true">diamond</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Trabalhamos com géis hipoalergênicos, esmaltes importados e dermocosméticos de alta pureza.</p>
+          </article>
+          <article class="bg-light-surface-container rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Ambiente confortável</h3>
+              <span class="material-symbols-outlined text-rose-gold" aria-hidden="true">chair</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Poltronas ergonômicas, climatização suave, café especial e música ambiente relaxante.</p>
+          </article>
+          <article class="bg-light-surface-container rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Respeito e cuidado</h3>
+              <span class="material-symbols-outlined text-rose-gold" aria-hidden="true">handshake</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Pontualidade rigorosa e acolhimento genuíno para valorizar o seu momento de autocuidado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria de beleza -->
+    <section id="galeria" class="py-16 lg:py-24 bg-light-surface-container-low border-y border-light-outline-variant/50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary uppercase tracking-wider">Inspirações</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mt-2">
+              Galeria de beleza
+            </h2>
+          </div>
+          <a href="https://instagram.com/divinanailsbeauty" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface font-body text-label-lg hover:bg-rose-gold-soft transition-colors duration-state-change self-start">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">photo_camera</span>
+            <span>@divinanailsbeauty</span>
+          </a>
+        </div>
+
+        <!-- Filtros da Galeria -->
+        <div class="flex flex-wrap items-center gap-2 mb-8">
+          <button type="button" data-gallery-filter="todos" class="gallery-filter px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md transition-colors duration-state-change">Todos</button>
+          <button type="button" data-gallery-filter="unhas-decoradas" class="gallery-filter px-4 py-2 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md transition-colors duration-state-change">Unhas decoradas</button>
+          <button type="button" data-gallery-filter="alongamentos" class="gallery-filter px-4 py-2 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md transition-colors duration-state-change">Alongamentos</button>
+          <button type="button" data-gallery-filter="manicure" class="gallery-filter px-4 py-2 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md transition-colors duration-state-change">Manicure</button>
+          <button type="button" data-gallery-filter="pedicure" class="gallery-filter px-4 py-2 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md transition-colors duration-state-change">Pedicure</button>
+          <button type="button" data-gallery-filter="estetica" class="gallery-filter px-4 py-2 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md transition-colors duration-state-change">Estética</button>
+          <button type="button" data-gallery-filter="ambiente" class="gallery-filter px-4 py-2 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-body text-label-md transition-colors duration-state-change">Ambiente</button>
+        </div>
+
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- Tabela de Preços e Benefícios -->
+    <section id="precos" class="py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary uppercase tracking-wider">Transparência &amp; Vantagens</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mt-2">
+            Tabela de Preços e Pacotes
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-2">
+            Valores claros em reais, duração estimada e condições especiais em combos, pacotes mensais e vale-presente.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7 bg-light-surface-container rounded-md border border-light-outline-variant overflow-hidden shadow-sm">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-5 py-3.5 font-body text-label-md text-light-on-surface-variant uppercase">Serviço</th>
+                  <th scope="col" class="px-5 py-3.5 font-body text-label-md text-light-on-surface-variant uppercase">Categoria</th>
+                  <th scope="col" class="px-5 py-3.5 font-body text-label-md text-light-on-surface-variant uppercase">Duração</th>
+                  <th scope="col" class="px-5 py-3.5 font-body text-label-md text-light-on-surface-variant uppercase text-right">Valor</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant/60">
+                <tr>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface font-medium">Manicure tradicional</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant">Unhas</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant tabular-nums">45 min</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-primary font-semibold text-right tabular-nums">R$ 55,00</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface font-medium">Esmaltação em gel</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant">Unhas</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant tabular-nums">60 min</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-primary font-semibold text-right tabular-nums">R$ 95,00</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface font-medium">Alongamento em fibra de vidro</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant">Unhas</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant tabular-nums">120 min</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-primary font-semibold text-right tabular-nums">R$ 195,00</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface font-medium">Spa dos pés</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant">Unhas</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant tabular-nums">60 min</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-primary font-semibold text-right tabular-nums">R$ 90,00</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface font-medium">Depilação íntima completa</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant">Depilação</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant tabular-nums">40 min</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-primary font-semibold text-right tabular-nums">R$ 85,00</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface font-medium">Limpeza de pele profunda</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant">Estética</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant tabular-nums">75 min</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-primary font-semibold text-right tabular-nums">R$ 160,00</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface font-medium">Design de sobrancelhas com henna</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant">Estética</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant tabular-nums">45 min</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-primary font-semibold text-right tabular-nums">R$ 75,00</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface font-medium">Massagem relaxante</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant">Estética</td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-light-on-surface-variant tabular-nums">60 min</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-primary font-semibold text-right tabular-nums">R$ 140,00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="lg:col-span-5 grid grid-cols-1 gap-4">
+            <div class="bg-light-surface-container rounded-md border border-light-outline-variant p-5 shadow-sm">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="px-3 py-1 rounded-full bg-dourado-soft text-light-on-tertiary-container font-body text-label-md">Combo Destaque</span>
+                <span class="font-body text-title-md text-light-primary tabular-nums">R$ 110,00</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface">Combo Mãos &amp; Pés</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-1">Manicure tradicional + Pedicure completa com hidratação de manteiga de karité.</p>
+            </div>
+
+            <div class="bg-light-surface-container rounded-md border border-light-outline-variant p-5 shadow-sm">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-md">Pacote Mensal</span>
+                <span class="font-body text-title-md text-light-primary tabular-nums">R$ 220,00/mês</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface">Clube Divina Sempre Bela</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-1">4 manicures + 2 pedicures mensais com prioridade de agenda.</p>
+            </div>
+
+            <div class="bg-light-surface-container rounded-md border border-light-outline-variant p-5 shadow-sm flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <div>
+                  <h3 class="font-body text-title-md text-light-on-surface">Cupom de 1ª Visita &amp; Fidelidade</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">10% de desconto com o código <strong>DIVINA10</strong> + Cartão Fidelidade (a cada 8 visitas, ganhe 1 Spa dos Pés).</p>
+                </div>
+                <span class="material-symbols-outlined text-dourado text-[28px]" aria-hidden="true">card_giftcard</span>
+              </div>
+              <div class="pt-2 border-t border-light-outline-variant/60 flex items-center justify-between">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Vale-presente personalizado disponível</span>
+                <a href="agendar.html" class="font-body text-label-md text-light-primary hover:underline">Resgatar agora</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="py-16 lg:py-24 bg-light-surface-container-low border-y border-light-outline-variant/50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary uppercase tracking-wider">Experiências Reais</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mt-2">
+              O que nossas clientes dizem
+            </h2>
+          </div>
+          
+        </div>
+
+        <div id="reviews-filled" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="bg-light-surface-container rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-1 text-dourado" aria-label="5 de 5 estrelas">
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">“Ambiente impecável e muito acolhedor. Meu alongamento em fibra de vidro ficou super natural e durou mais de 25 dias sem descolar.”</p>
+            </div>
+            <div class="pt-3 border-t border-light-outline-variant/60 flex items-center justify-between">
+              <span class="font-body text-label-lg text-light-on-surface">Fernanda Souza</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">18/11/2026</span>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-1 text-dourado" aria-label="5 de 5 estrelas">
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">“A limpeza de pele com a Juliana foi maravilhosa! Saí com a pele iluminada e ainda aproveitei para fazer o design de sobrancelhas.”</p>
+            </div>
+            <div class="pt-3 border-t border-light-outline-variant/60 flex items-center justify-between">
+              <span class="font-body text-label-lg text-light-on-surface">Mariana Ribeiro</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">29/11/2026</span>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-1 text-dourado" aria-label="5 de 5 estrelas">
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">“Agendamento online super prático, zero atraso e higiene exemplar. O spa dos pés é o meu momento favorito da semana.”</p>
+            </div>
+            <div class="pt-3 border-t border-light-outline-variant/60 flex items-center justify-between">
+              <span class="font-body text-label-lg text-light-on-surface">Patrícia Mendes</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">04/12/2026</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Estado vazio elegante (para produção antes de avaliações reais) -->
+        <div id="reviews-empty" class="hidden bg-light-surface-container rounded-md border border-light-outline-variant p-10 text-center max-w-xl mx-auto">
+          <span class="material-symbols-outlined text-[36px] text-rose-gold mb-3" aria-hidden="true">reviews</span>
+          <h3 class="font-headline text-headline-sm text-light-on-surface">Avaliações verificadas em breve</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-2">
+            Publicamos exclusivamente depoimentos reais de clientes após o atendimento. Agende sua visita e compartilhe sua experiência!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato e Localização -->
+    <section id="contato" class="py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <div>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary uppercase tracking-wider">Visite o Estúdio</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mt-2">
+              Contato e Localização
+            </h2>
+          </div>
+
+          <div class="bg-light-surface-container rounded-md border border-light-outline-variant p-6 shadow-sm flex flex-col gap-4">
+            <div class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-light-primary mt-0.5" aria-hidden="true">location_on</span>
+              <div>
+                <p class="font-body text-label-lg text-light-on-surface">Endereço</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">Rua das Camélias, 412 — Jardim Paulista, São Paulo/SP</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-light-primary mt-0.5" aria-hidden="true">schedule</span>
+              <div>
+                <p class="font-body text-label-lg text-light-on-surface">Horário de funcionamento</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">Terça a Sábado: 09h às 19h</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-light-primary mt-0.5" aria-hidden="true">call</span>
+              <div>
+                <p class="font-body text-label-lg text-light-on-surface">Telefone &amp; WhatsApp</p>
+                <p class="font-body text-body-md text-light-on-surface-variant tabular-nums">(11) 99842-3100</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-light-primary mt-0.5" aria-hidden="true">photo_camera</span>
+              <div>
+                <p class="font-body text-label-lg text-light-on-surface">Instagram</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">@divinanailsbeauty</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mapa Google Maps / Visual de Localização -->
+          <div class="bg-light-surface-container rounded-md border border-light-outline-variant p-4 shadow-sm">
+            <div class="rounded-sm bg-light-surface-container-high h-48 flex flex-col items-center justify-center gap-2 text-center p-4">
+              <span class="material-symbols-outlined text-[32px] text-light-primary" aria-hidden="true">map</span>
+              <p class="font-body text-label-lg text-light-on-surface">Mapa Interativo — Jardim Paulista, SP</p>
+              <a href="https://maps.google.com/?q=Rua+das+Camelias+412+Jardim+Paulista+Sao+Paulo" target="_blank" rel="noopener noreferrer" class="font-body text-label-md text-light-primary hover:underline">Abrir rota no Google Maps</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <form id="contact-form" class="bg-light-surface-container rounded-md border border-light-outline-variant p-8 shadow-sm flex flex-col gap-5">
+            <h3 class="font-headline text-headline-md text-light-on-surface">Envie uma mensagem</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Dúvidas sobre pacotes, vale-presente ou atendimento para noivas e eventos? Fale com nossa equipe.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-body text-label-md text-light-on-surface">Seu nome</span>
+                <input type="text" required placeholder="Ex.: Ana Paula" class="rounded-sm border border-light-outline-variant bg-light-surface-container px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-body text-label-md text-light-on-surface">WhatsApp / Telefone</span>
+                <input type="tel" required placeholder="(11) 99999-9999" class="rounded-sm border border-light-outline-variant bg-light-surface-container px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-md text-light-on-surface">E-mail (opcional)</span>
+              <input type="email" placeholder="voce@exemplo.com.br" class="rounded-sm border border-light-outline-variant bg-light-surface-container px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-md text-light-on-surface">Mensagem</span>
+              <textarea rows="4" required placeholder="Como podemos ajudar?" class="rounded-sm border border-light-outline-variant bg-light-surface-container px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+            </label>
+
+            <label class="flex items-center gap-2.5">
+              <input type="checkbox" required class="rounded-sm border-light-outline-variant text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-sm text-light-on-surface-variant">Concordo com o tratamento dos meus dados apenas para retorno do contato, em conformidade com a LGPD.</span>
+            </label>
+
+            <div class="flex items-center justify-between gap-4 pt-2">
+              <button type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm hover:opacity-95">
+                <span>Continuar no WhatsApp</span>
+              </button>
+              <span id="contact-feedback" class="hidden font-body text-label-md text-success">Mensagem enviada com sucesso! Retornaremos em breve.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-light-surface-container border-t border-light-outline-variant pt-10 pb-24">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <span class="material-symbols-outlined text-light-primary" aria-hidden="true">spa</span>
+        <span class="font-headline text-headline-sm text-light-on-surface">Divina Nails &amp; Beauty</span>
+      </div>
+      <p class="font-body text-body-sm text-light-on-surface-variant text-center">
+        © 2026 Divina Nails &amp; Beauty. Todos os direitos reservados. Dados protegidos conforme a LGPD.
+      </p>
+      <div class="flex items-center gap-4">
+        <a href="agendar.html" class="font-body text-label-md text-light-primary hover:underline">Agendar horário</a>
+        
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="https://wa.me/5511998423100?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20e%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-5 py-3.5 rounded-full bg-success text-on-success font-body text-label-lg shadow-lg hover:opacity-95 transition-transform duration-state-change active:scale-95">
+    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <!-- Modal Lightbox da Galeria -->
+  <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/75 flex items-center justify-center p-6">
+    <div class="bg-light-surface-container rounded-md max-w-2xl w-full overflow-hidden shadow-xl border border-light-outline-variant">
+      <div class="flex items-center justify-between px-5 py-3.5 border-b border-light-outline-variant">
+        <h3 id="lightbox-title" class="font-headline text-headline-sm text-light-on-surface">Trabalho</h3>
+        <button id="lightbox-close" type="button" aria-label="Fechar imagem" class="w-9 h-9 rounded-full border border-light-outline-variant flex items-center justify-center text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div class="p-4">
+        <img id="lightbox-img" alt="" class="w-full max-h-[716px] object-cover rounded-sm">
+      </div>
+    </div>
+  </div>
+
+  <script src="catalogo.js"></script>
+  <script>
+
+
+    const galleryItems = [
+      { title: "Inspiração para nail art", cat: "unhas-decoradas", img: "assets/foto-7.jpg" },
+      { title: "Detalhes de alongamento", cat: "alongamentos", img: "assets/foto-8.jpg" },
+      { title: "Manicure clássica", cat: "manicure", img: "assets/foto-1.jpg" },
+      { title: "Spa dos pés e pedicure natural", cat: "pedicure", img: "assets/foto-2.jpg" },
+      { title: "Cuidados de estética", cat: "estetica", img: "assets/foto-9.jpg" },
+      { title: "Ambiente de beleza", cat: "ambiente", img: "assets/foto-3.jpg" }
+    ];
+
+    function renderServices(category) {
+      const grid = document.getElementById("services-grid");
+      grid.innerHTML = servicesData[category].map(s => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container rounded-md border border-light-outline-variant overflow-hidden shadow-sm flex flex-col justify-between h-full">
+          <div>
+            <img src="${s.img}" alt="${s.name}" class="w-full h-48 object-cover">
+            <div class="p-5 flex flex-col gap-2">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="font-body text-title-lg text-light-on-surface">${s.name}</h3>
+                <span class="font-body text-label-md px-2.5 py-1 rounded-full bg-light-surface text-light-on-surface-variant tabular-nums shrink-0">${s.duration}</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">${s.desc}</p>
+            </div>
+          </div>
+          <footer class="px-5 pb-5 pt-3 border-t border-light-outline-variant/60 flex items-center justify-between gap-3">
+            <span class="font-body text-title-md text-light-primary tabular-nums">${s.price}</span>
+            <a href="agendar.html?servico=${encodeURIComponent(s.name)}" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-md hover:opacity-95">Agendar</a>
+          </footer>
+        </article>
+      `).join("");
+    }
+
+    function renderGallery(filter) {
+      const grid = document.getElementById("gallery-grid");
+      const list = filter === "todos" ? galleryItems : galleryItems.filter(i => i.cat === filter);
+      grid.innerHTML = list.map(item => `
+        <button type="button" data-img="${item.img}" data-title="${item.title}" class="gallery-card group relative rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container shadow-sm text-left">
+          <img src="${item.img}" alt="${item.title}" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+          <div class="p-4 flex items-center justify-between gap-2">
+            <span class="font-body text-label-lg text-light-on-surface">${item.title}</span>
+            <span class="material-symbols-outlined text-light-primary text-[18px]">zoom_in</span>
+          </div>
+        </button>
+      `).join("");
+
+      document.querySelectorAll(".gallery-card").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.getElementById("lightbox-img").src = btn.dataset.img;
+          document.getElementById("lightbox-title").textContent = btn.dataset.title;
+          document.getElementById("lightbox-modal").classList.remove("hidden");
+        });
+      });
+    }
+
+    document.querySelectorAll(".service-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".service-tab").forEach(t => {
+          t.setAttribute("aria-selected", "false");
+          t.classList.remove("bg-light-primary", "text-light-on-primary");
+          t.classList.add("text-light-on-surface-variant");
+        });
+        tab.setAttribute("aria-selected", "true");
+        tab.classList.add("bg-light-primary", "text-light-on-primary");
+        tab.classList.remove("text-light-on-surface-variant");
+        renderServices(tab.dataset.serviceTab);
+      });
+    });
+
+    document.querySelectorAll(".gallery-filter").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".gallery-filter").forEach(b => {
+          b.classList.remove("bg-light-primary", "text-light-on-primary");
+          b.classList.add("bg-light-surface-container", "border", "border-light-outline-variant", "text-light-on-surface-variant");
+        });
+        btn.classList.add("bg-light-primary", "text-light-on-primary");
+        btn.classList.remove("bg-light-surface-container", "border", "border-light-outline-variant", "text-light-on-surface-variant");
+        renderGallery(btn.dataset.galleryFilter);
+      });
+    });
+
+    document.getElementById("lightbox-close").addEventListener("click", () => {
+      document.getElementById("lightbox-modal").classList.add("hidden");
+    });
+
+    document.getElementById("mobile-menu-btn").addEventListener("click", () => {
+      const closed = document.getElementById("mobile-menu").classList.toggle("hidden");
+      document.getElementById("mobile-menu-btn").setAttribute("aria-expanded", String(!closed));
+    });
+
+    document.getElementById("contact-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const message = ["Olá, sou " + form.querySelector("[type=text]").value,
+        form.querySelector("[type=tel]").value, form.querySelector("[type=email]").value,
+        form.querySelector("textarea").value].filter(Boolean).join("\n");
+      location.href = "https://wa.me/5511998423100?text=" + encodeURIComponent(message);
+    });
+    document.querySelector("#mobile-menu").addEventListener("click", () => {
+      document.querySelector("#mobile-menu").classList.add("hidden");
+      document.querySelector("#mobile-menu-btn").setAttribute("aria-expanded", "false");
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") document.querySelector("#lightbox-close").click();
+    });
+    renderServices("unhas");
+    renderGallery("todos");
+  </script>
+
+
+</body></html>

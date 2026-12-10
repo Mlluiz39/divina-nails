@@ -1,0 +1,28 @@
+:root{--ink:#392126;--rose:#884654;--paper:#fcf8f4}
+html{scroll-padding-top:5.5rem} :focus-visible{outline:3px solid #884654;outline-offset:4px}
+#inicio{background:radial-gradient(ellipse at top right,#ead3cf,transparent 63%),#f8f1e9}
+#inicio h1{font-size:clamp(2.7rem,4.7vw,4.85rem);line-height:1.06;letter-spacing:-.045em;color:var(--ink)}
+#inicio h1 em{color:var(--rose);font-weight:400}
+#inicio .lg\:col-span-6>.relative{border-radius:45% 45% 1.4rem 1.4rem;padding:.55rem;background:#fffaf5}
+#inicio .lg\:col-span-6>.relative img{border-radius:inherit}
+.initials{display:grid;place-items:center;border-radius:50%;width:3rem;height:3rem;background:#ffecef;color:var(--rose);font-family:Georgia,serif;font-size:1.25rem}
+.booking{min-height:100vh;background:var(--paper);color:var(--ink);font-family:Poppins,Arial,sans-serif}
+.booking header{padding:1.25rem max(5vw,1rem);background:white;border-bottom:1px solid #dbc6c9;display:flex;justify-content:space-between;align-items:center}
+.wordmark{font-family:"Playfair Display",Georgia,serif;font-size:1.6rem}.booking a{color:var(--rose)}
+.booking main{max-width:46rem;margin:auto;padding:clamp(2rem,6vw,5rem) 1.25rem}
+.booking h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(2.3rem,5vw,3.6rem);line-height:1.15;margin-bottom:1rem}
+.booking form{background:white;border:1px solid #decdd0;border-radius:1.2rem;padding:clamp(1.1rem,4vw,2rem);margin-top:1.5rem;display:grid;gap:1.1rem}
+.booking label{display:grid;gap:.35rem}.booking input,.booking select{border:1px solid #ac9699;border-radius:.45rem;padding:.7rem;width:100%;color:var(--ink);background-color:#fff}
+.booking button{background:var(--rose);color:white;padding:.85rem 1rem;border-radius:2rem;font-weight:600}
+.booking output{color:var(--rose);font-weight:600}.field-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:480px){.field-row{grid-template-columns:1fr}header>.max-w-7xl{padding-inline:.75rem;gap:.3rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{transition:none!important}}
+@media(max-width:600px){
+ header [data-component-id="button-with-icon"] .material-symbols-outlined{display:none}
+ header a[href="#inicio"]{gap:.375rem}
+ header a[href="#inicio"]>span{display:none}
+ #precos .grid>*{min-width:0}
+ #precos div:has(>table){overflow-x:auto}
+ #precos td,#precos th{padding-inline:.65rem}
+ .grid>*{min-width:0}
+}
