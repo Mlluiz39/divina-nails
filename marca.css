@@ -96,3 +96,5 @@ form output { color: var(--pink); font: 1.5rem var(--serif) }
 }
 @media(max-width: 28rem) { .fields { grid-template-columns: 1fr } .actions { gap: 1rem } }
 @media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+
+iframe#nl-badge-frame { display: none !important }
