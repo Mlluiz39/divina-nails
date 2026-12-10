@@ -1,2 +1,6 @@
 # Artes originais de referência (os recortes públicos estão em WebP)
 /assets/179694*.jpg
+/assets/originais/
+
+# Cópia local do site, fora da publicação do Netlify
+/dist/
