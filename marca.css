@@ -98,3 +98,11 @@ form output { color: var(--pink); font: 1.5rem var(--serif) }
 @media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
 
 iframe#nl-badge-frame { display: none !important }
+
+.gallery button:focus-visible img { box-shadow: 0 5px 18px #49283a30 }
+@media (hover: hover) {
+  .gallery button:hover img { box-shadow: 0 5px 18px #49283a30 }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .gallery img { transition: box-shadow .2s ease }
+}
