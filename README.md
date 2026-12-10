@@ -2,7 +2,7 @@
 
 *Cuide de você, porque você merece.*
 
-Site de manicure, pedicure, spa dos pés e depilação. As fotografias, o rosa das flores e os detalhes dourados vêm das artes do Espaço Lucianna Sabino.
+Site de manicure, pedicure, spa dos pés e depilação. As fotografias, o rosa das flores e os detalhes dourados vêm das artes do Espaço Lucianna Sabino que fez toda arte.
 
 ![Página inicial do Espaço Lucianna Sabino com francesinha, rosas e pérolas](docs/previa.jpg)
 
