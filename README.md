@@ -1,24 +1,20 @@
-# Divina Nails & Beauty
+# Espaço Lucianna Sabino
 
-*“Sua beleza merece um cuidado especial.”*
+*Cuide de você, porque você merece.*
 
-Site do estúdio Divina Nails & Beauty, no Jardim Paulista, em São Paulo. A cliente pode explorar os serviços, comparar valores e levar sua escolha direto para uma conversa com a equipe.
+Site de manicure, pedicure, spa dos pés e depilação. As fotografias, o rosa das flores e os detalhes dourados vêm das artes do Espaço Lucianna Sabino.
 
-![Página inicial da Divina Nails & Beauty, com a identidade em rosé, a fotografia de manicure e os botões de agendamento e serviços](docs/previa.jpg)
+![Página inicial do Espaço Lucianna Sabino com francesinha, rosas e pérolas](docs/previa.jpg)
 
-## Do catálogo ao agendamento
+## Da escolha ao agendamento
 
-1. **Explore os serviços.** O catálogo reúne 22 opções de unhas, depilação e estética. Cada cartão apresenta o valor e a duração. A galeria permite filtrar inspirações e ampliar as fotos.
-2. **Escolha um horário.** O botão **Agendar** abre o formulário com o serviço selecionado. A cliente informa nome, data, horário e preferência de profissional. As opções consideram a duração do serviço e o expediente do estúdio, de terça a sábado, das 9h às 19h.
-3. **Converse com a equipe.** O site prepara a mensagem no WhatsApp. A cliente revisa e envia o pedido, e a equipe verifica a disponibilidade e confirma a reserva.
+A cliente consulta o preço, escolhe um serviço e sugere data e horário. O formulário prepara a mensagem para o WhatsApp e Lucianna confirma a disponibilidade. Os valores de depilação são informados na conversa.
 
 ## Executar localmente
 
-O projeto usa HTML, CSS e JavaScript e pode ser aberto diretamente pelo arquivo `index.html`. Para navegar com um servidor local, execute os comandos abaixo com o Git e o Python 3 instalados.
+Na raiz do repositório, execute:
 
 ```sh
-git clone https://github.com/Mlluiz39/divina-nails.git
-cd divina-nails
 python3 -m http.server 8000
 ```
 
@@ -26,19 +22,14 @@ Abra [localhost:8000](http://localhost:8000) no navegador.
 
 ## Guia de edição
 
-| Para atualizar | Edite |
+| Para atualizar | Arquivo |
 | --- | --- |
-| Apresentação do estúdio, galeria, tabela de preços e contato | [index.html](index.html) |
-| Nomes, preços e duração dos serviços no catálogo e no agendamento | [catalogo.js](catalogo.js) |
-| Campos do formulário e lista de profissionais | [agendar.html](agendar.html) |
-| Horários oferecidos e mensagem de solicitação pelo WhatsApp | [reserva.js](reserva.js) |
-| Estilos de base e ajustes visuais da marca | [estilos.css](estilos.css) e [marca.css](marca.css) |
-| Fotografias usadas no site | [assets/](assets/) |
+| Serviços e preços exibidos nas duas páginas | [catalogo.js](catalogo.js) |
+| Página inicial, fotos, pagamentos e contatos | [index.html](index.html) |
+| Lista de serviços e ampliação da galeria | [inicio.js](inicio.js) |
+| Formulário e mensagem para o WhatsApp | [agendar.html](agendar.html) e [reserva.js](reserva.js) |
+| Paleta, tipografia e layout responsivo | [marca.css](marca.css) |
 
-Ao alterar um preço, atualize também a tabela da página inicial se o serviço estiver listado nela.
+## Netlify
 
-## Publicar no Netlify
-
-Importe o repositório `Mlluiz39/divina-nails` no Netlify e selecione a branch `main`. Deixe o comando de build em branco. O [netlify.toml](netlify.toml) define a raiz do repositório (`.`) como diretório de publicação, onde está o `index.html`.
-
-Com o deploy contínuo habilitado, cada push para a `main` inicia uma nova publicação.
+O [netlify.toml](netlify.toml) publica a raiz do repositório. Para deploy contínuo, conecte a branch `main` e deixe o comando de build em branco.
