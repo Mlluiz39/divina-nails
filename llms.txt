@@ -1,0 +1,32 @@
+# Espaço Lucianna Sabino
+
+> O Espaço Lucianna Sabino é um espaço de manicure, pedicure, spa dos pés e depilação em Diadema (bairro Canhema), São Paulo, Brasil, com atendimento mediante agendamento pelo WhatsApp. Manicure a partir de R$ 30.
+
+O Espaço Lucianna Sabino atende em Diadema - SP, no bairro Canhema (CEP 09941-250), e informa o endereço completo pelo WhatsApp antes da visita. A profissional responsável é a Lucianna Sabino. Os valores atuais são: Só mão (manicure) R$ 30,00; Só pé (pedicure) R$ 35,00; Pé e mão (manicure e pedicure na mesma visita) R$ 60,00; Spa dos pés R$ 85,00; Depilação sob consulta. Aceita Pix, cartão de crédito e débito (o valor no crédito pode variar conforme a maquininha).
+
+Para agendar: escolha um serviço na página de agendamento, informe a data e o horário desejados e envie a solicitação pelo WhatsApp. A Lucianna confirma a disponibilidade do horário.
+
+## Serviços e valores
+
+- [Serviços e valores — Espaço Lucianna Sabino](https://espaco-lucianna-sabino.netlify.app/#servicos): tabela completa de manicure, pedicure, spa dos pés e depilação em Diadema, com preços em reais (BRL).
+- [Página inicial](https://espaco-lucianna-sabino.netlify.app/): apresentação do Espaço Lucianna Sabino, com galeria de unhas (francesinha clássica, lilás perolado, cinza com brilho e azul com poás).
+
+## Agendamento
+
+- [Agendar horário](https://espaco-lucianna-sabino.netlify.app/agendar.html): formulário para solicitar manicure, pedicure, spa dos pés ou depilação em data e horário escolhidos; a confirmação é feita pelo WhatsApp com a Lucianna.
+
+## Perguntas frequentes
+
+- [Perguntas frequentes](https://espaco-lucianna-sabino.netlify.app/#perguntas): onde fica, quanto custa, como agendar, formas de pagamento e como pedir o endereço completo.
+
+## Contato
+
+- WhatsApp principal: +55 11 98110-9810 — https://wa.me/5511981109810
+- WhatsApp alternativo: +55 11 97558-0847 — https://wa.me/5511975580847
+- Instagram: [@cristinalucianna](https://www.instagram.com/cristinalucianna/)
+- Localização: Diadema - SP, bairro Canhema, CEP 09941-250, Brasil. O endereço completo é informado pelo WhatsApp antes da visita.
+- Pagamento: Pix, cartão de crédito e débito.
+
+## Arquivo completo para IAs
+
+- [llms-full.txt](https://espaco-lucianna-sabino.netlify.app/llms-full.txt): versão completa com serviços, preços, passo a passo de agendamento e respostas às perguntas frequentes, para leitura por modelos de linguagem.

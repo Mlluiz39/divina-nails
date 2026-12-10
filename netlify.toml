@@ -1,2 +1,28 @@
 [build]
   publish = "."
+
+# URLs limpas apontam para os arquivos reais, para Google e IAs verem uma
+# única página canônica de cada endereço (sem duplicidades /agendar x .html).
+[[redirects]]
+  from = "/agendar"
+  to = "/agendar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Content-Type-Options = "nosniff"
+    Permissions-Policy = "interest-cohort=()"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"

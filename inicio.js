@@ -1,4 +1,6 @@
 const catalog = document.getElementById("catalogo");
+// O HTML já traz os serviços (para Google e IAs sem JavaScript); troca pelos do catalogo.js.
+catalog.replaceChildren();
 for (const service of services) {
   const row = document.createElement("a");
   row.className = "service";

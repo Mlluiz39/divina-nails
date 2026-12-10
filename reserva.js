@@ -1,6 +1,8 @@
 const form = document.getElementById("reserva");
 const fields = form.elements;
 const selected = new URLSearchParams(location.search).get("servico");
+// O HTML já traz as opções (para Google e IAs sem JavaScript); limpa antes de reconstruir.
+fields.servico.replaceChildren();
 for (const service of services) {
   fields.servico.add(new Option(service.name, service.name, false, service.name === selected));
 }

@@ -1,0 +1,76 @@
+# Espaço Lucianna Sabino — https://espaco-lucianna-sabino.netlify.app/
+# Acesso permitido a buscadores e a agentes de IA (ChatGPT, Claude, Gemini,
+# Perplexity e Google AI Overviews), para o site poder ser localizado e citado.
+# Content-Signal (sinal de uso de conteúdo): permitir busca, entrada em IA e treino.
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+# Todos os rastreadores
+User-agent: *
+Allow: /
+Disallow: /dist/
+
+# Buscadores tradicionais
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Google AI (Gemini usa Google-Extended como sinal de permissão)
+User-agent: Google-Extended
+Allow: /
+
+# OpenAI — ChatGPT (treino, busca e navegação pelo usuário)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic — Claude (treino, busca e navegação pelo usuário)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Apple Intelligence / Siri / Spotlight
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Outros agentes de IA e buscadores de IA
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+# Resumo estruturado para modelos de linguagem
+# https://espaco-lucianna-sabino.netlify.app/llms.txt
+
+Sitemap: https://espaco-lucianna-sabino.netlify.app/sitemap.xml

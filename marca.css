@@ -100,6 +100,13 @@ form output { color: var(--pink); font: 1.5rem var(--serif) }
 iframe#nl-badge-frame { display: none !important }
 
 .gallery button:focus-visible img { box-shadow: 0 5px 18px #49283a30 }
+.faq-intro { color: var(--muted); max-width: 42rem; margin-top: 1rem }
+.faq-list { margin-top: 2rem; border-top: 1px solid var(--line) }
+.faq-item { padding: 1.2rem .4rem; border-bottom: 1px solid var(--line) }
+.faq-item h3 { font-size: 1.35rem; margin-bottom: .4rem }
+.faq-item p { color: var(--muted); max-width: 42rem }
+.booking-steps { color: var(--muted); max-width: 30rem; margin-top: 1.5rem; padding-left: 1.4rem; display: grid; gap: .6rem }
+.booking-steps strong { color: var(--ink) }
 @media (hover: hover) {
   .gallery button:hover img { box-shadow: 0 5px 18px #49283a30 }
 }
